@@ -6,39 +6,42 @@ const experiences = [
   {
     company: "U Plus Education",
     role: "Data Analyst & Web Assistant",
-    location: "Markham, ON",
+    location: "Richmond Hill, ON",
     duration: "Nov 2025 – Present",
     description: [
-      "Built an end-to-end ETL pipeline using pandas to clean and standardize immigration datasets, validating nulls and outliers before loading into SQLite.",
-      "Developed an interactive Plotly Dash dashboard backed by a FastAPI REST layer for real-time data retrieval and summary statistics.",
-      "Trained and compared Decision Tree and Random Forest models to forecast immigration volumes, evaluating performance with MAE and R².",
-      "Redesigned community webpages in Figma, improving visual hierarchy and brand alignment."
+      "Built a pandas-based ETL pipeline to clean, validate, and standardize Canadian immigration datasets before loading transformed data into SQLite.",
+      "Developed an interactive Plotly Dash dashboard and FastAPI REST layer with real-time filters and custom endpoints for summary statistics.",
+      "Trained and compared Decision Tree and Random Forest models to forecast invitation volumes, evaluating performance with MAE, RMSE, and R².",
+      "Redesigned community webpages in Figma, improving readability and visual hierarchy according to brand guidelines."
     ],
-    skills: ["Python", "Pandas", "FastAPI", "Plotly Dash", "SQLite", "Figma"]
+    skills: ["Python", "Pandas", "FastAPI", "Plotly Dash", "SQLite", "Figma", "Machine Learning"]
   },
   {
     company: "SaTS Lab, York University",
     role: "Software Engineer",
+    role_type: "Research",
     location: "Toronto, ON",
     duration: "May – Aug 2023",
     description: [
-      "Independently built a real-time body tracking system in Unity/C# using Azure Kinect SDK for portable clinical applications.",
-      "Implemented joint-angle analysis for various mobility exercises, providing real-time corrective cues and rep counting.",
-      "Resolved multi-person tracking conflicts by engineering a custom nearest-subject filter."
+      "Independently built a real-time body tracking system in Unity/C# using Azure Kinect SDK, adopted by the lab for ongoing portable application development.",
+      "Implemented four exercise modes (sitting, standing, full/partial body) with real-time joint-angle analysis and live corrective feedback.",
+      "Resolved multi-person tracking conflicts by engineering a custom nearest-subject filter to ensure data integrity during clinical sessions.",
+      "Iteratively tested exercise modes to identify and resolve tracking discrepancies across varying mobility levels."
     ],
-    skills: ["C#", "Unity", "Azure Kinect SDK", "Real-time Tracking"]
+    skills: ["C#", "Unity", "Azure Kinect SDK", "Real-time Tracking", "Joint-Angle Analysis"]
   },
   {
     company: "Trinity Communication Services Ltd",
-    role: "Software Developer Co-op",
+    role: "Software Developer",
     location: "Brampton, ON",
     duration: "Sept – Dec 2022",
     description: [
-      "Co-developed an Odoo ERP Material Request module, digitizing manual paper logs for real-time inventory visibility.",
-      "Integrated module across Inventory, Projects, and Sales to automate stock notifications and streamline reordering.",
-      "Authored technical documentation for the warehouse team to ensure independent system operation."
+      "Co-developed an Odoo ERP Material Request module integrated across Inventory, Projects, Sales, and Purchase modules to digitize manual paper logs.",
+      "Automated low-stock notifications and material tracking, providing real-time inventory visibility for the entire organization.",
+      "Conducted end-to-end integration testing in staging environments to validate data flow and prevent regressions across the 4 integrated modules.",
+      "Authored technical documentation for a 4-person warehouse team to ensure independent system operation and troubleshooting post-launch."
     ],
-    skills: ["Python", "Odoo ERP", "PostgreSQL", "XML", "Inventory Management"]
+    skills: ["Python", "Odoo ERP", "PostgreSQL", "XML", "Integration Testing", "Technical Writing"]
   }
 ];
 ---
